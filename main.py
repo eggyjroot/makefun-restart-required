@@ -1,20 +1,19 @@
-"""Restart Required to Update: The Honest One-Line Popup (R2 remedial).
+"""Restart Required to Update: The Honest One-Line Popup (final RB).
 
-R1 diagnosis: the exam/proctor entry placed #22/3,590 (689.102). The visible
-R1 neighbors #17-#27 all stack the field-family code the R1 entry skipped:
-malice confession ("we waited/watched/picked"), brief-literal stakes (tabs
-count + named unsaved file + boss/screen-share witness), trivial update
-payoff (icon moved 2-3 pixels, one new emoji), fake popup buttons. A fresh
-census (160 sampled artifacts, field 3,590) measured the empty cells this
-entry adds on top of that stack: verbatim update-screen text (5.0% of field)
-and "Undoing changes" (0/160) -- the real Windows rollback screen ("You're
-30% there. Please keep your computer on." / "Something didn't go as planned.
-No need to worry--undoing changes."). The punch contrasts the boss's work
-surviving with the user's being undone, then the decorative Later button.
+R2 diagnosis: the P3 entry fell to #1,725/5,360. A fresh census (160 sampled
+artifacts) measured the saturated cells P3 stacked (tabs 75%, unsaved 73.8%,
+fake buttons 35%) and the empty cells it should have kept alone: verbatim
+update-screen text ("You're 30% there.", 0/160), "Undoing changes" (0/160),
+and payroll/payday (payday 0/160). External one-liner code verified
+2026-12-12: the funny word goes last, nothing after the reveal; specific
+beats general; cut words between setup and punch. RB therefore drops the
+saturated tabs/buttons, keeps malice confession ("We waited"), boss witness,
+trivial payoff (icon 2px), and both verbatim empty cells, and ends on the
+punch word itself: "payday."
 """
 import os
 
-ENTRY = "Restart required. We waited for your boss's 'share your screen': 47 tabs, Deck_FINAL unsaved, to move an icon 2px. 'You're 30% there.' 'Undoing changes.' His stayed. Yours didn't. [Now] [Later*]"
+ENTRY = "Restart required. We waited for Payroll_FINAL, boss watching, 47 salaries unsaved, to move an icon 2px. 'You're 30% there.' 'Undoing changes.' Including payday."
 
 
 def entry_line() -> str:
