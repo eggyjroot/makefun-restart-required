@@ -10,6 +10,8 @@ beats general; cut words between setup and punch. RB therefore drops the
 saturated tabs/buttons, keeps malice confession ("We waited"), boss witness,
 trivial payoff (icon 2px), and both verbatim empty cells, and ends on the
 punch word itself: "payday."
+
+Final RB, approved by jroot 2026-12-12; raw output 160 of 199.
 """
 import os
 
